@@ -120,6 +120,10 @@ Daily notifications are planned by testable logic (`recipe_notification_plan`) a
 |---|---|---|---|
 | ![Home](assets/home.png) | ![Recipe details](assets/recipe-details.png) | ![Cooking mode](assets/cooking-mode.png) | ![Search](assets/search.png) |
 
+| Recipes | Favourites (dark) | Settings | Home (dark) |
+|---|---|---|---|
+| ![Recipes](assets/recipes-grid.png) | ![Favourites](assets/favourites.png) | ![Settings](assets/settings.png) | ![Home dark](assets/home-dark.png) |
+
 ## 🔒 About the source code
 
 The source code is kept in a **private repository** to protect the work. This page documents the architecture, structure, and decisions behind it. I am happy to grant temporary read access for evaluation, or walk through the code live in an interview.

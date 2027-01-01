@@ -6,7 +6,6 @@ A complete Arabic (RTL) recipe app built with Flutter: 100+ mostly Egyptian reci
 
 - **▶️ Live demo:** https://wasafatk.vercel.app
 - **📱 Download APK:** https://drive.google.com/file/d/1PZ7cD0VBYqB_8t5uEzo0YSTbGYv6waMD/view?usp=drivesdk
-- **🔒 Privacy policy:** https://wasafatk-privacy.vercel.app
 - **👤 Developer:** [Mohamed Elgohary](https://github.com/mohamedelgohary883) — Flutter Developer
 
 ## ✨ Features

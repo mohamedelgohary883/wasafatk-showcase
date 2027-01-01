@@ -2,7 +2,7 @@
 
 A complete Arabic (RTL) recipe app built with Flutter: 100+ mostly Egyptian recipes, smart Arabic search, a step-by-step cooking mode, and full offline support.
 
-![Wasafatk collage](assets/collage.jpg)
+![Wasafatk poster](assets/wasafatk-poster.png)
 
 - **▶️ Live demo:** https://wasafatk.vercel.app
 - **📱 Download APK:** https://drive.google.com/file/d/1PZ7cD0VBYqB_8t5uEzo0YSTbGYv6waMD/view?usp=drivesdk
